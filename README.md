@@ -1,4 +1,4 @@
-# Fort Collins Wastewater Dashboard
+# Wastewater Dashboard
 
 Interactive demonstration dashboard for wastewater and infiltration/inflow analysis.
 
